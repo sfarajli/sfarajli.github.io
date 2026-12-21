@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+	<meta name="viewport" content="width=1024">
+	<link rel='stylesheet' type='text/css' href="/style.css">
+	<link rel="icon" type="image/x-icon" href="/favicon.ico">
+	<title>Public keys</title>
+</head>
+<body>
+<div id="header">
+	<table id="bar">
+	<tr>
+		<td id='header-name'>Suleyman Farajli</td>
+		<td id='quote'></td>
+	</tr>
+	</table>
+	<script>
+		const quotes = [{text:"Uncensored",action:"#"}, {text:"Oh mamma mia!",action:"#"}, {text:"Memento Mori!",action:"https://en.wikipedia.org/wiki/Memento_mori"}, {text:"Oh là là!",action:"#"}, {text:"C'est légal parce que je le veux",action:"#"}, {text:"Spirito Sanoooooooo!",action:"#"}];
+		const pick = quotes[Math.floor(Math.random() * quotes.length)];
+		const link = document.createElement("a");
+		link.textContent = pick.text;
+		link.href = pick.action;
+		document.getElementById("quote").appendChild(link);
+	</script>
+
+	<hr class="separator">
+
+<div class="menu">
+	<a class="menu_item" href="/home/index.html">Home/</a>
+	<a class="menu_item" href="/posts/index.html">Posts/</a>
+	<a class="menu_item" href="/archive/index.html">Archive/</a>
+	<a class="menu_item" href="/keys/index.html">Keys/</a>
+	<a class="menu_item right_menu_item" href="https://git.farajli.net">Git</a>
+</div>
+</div>
+<div class="text">
+<h1>GPG Key</h1>
+<h3>suleyman@farajli.net</h3>
+<ul>
+<li>Created: 2025-05-27</li>
+<li>Expires: 2027-01-01</li>
+<li>Fingerprint: AE38 55F0 F5E9 F27C 5F4D  CBC6 E340 C0B8 5F70 7B8C</li>
+</ul>
+<p>Import:<br />  
+<code>`curl https://farajli.net/keys/pubkey.asc | gpg --import</code>`</p>
+<p>Download: <a href="https://farajli.net/keys/pubkey.asc">pubkey.asc</a></p>
+<h1>SSH Key</h1>
+<p>Add to authorized keys:<br />  
+<code>curl https://farajli.net/keys/id_ed25519.pub &gt;&gt; ~/.ssh/authorized_keys</code></p>
+<p>Download: <a href="https://farajli.net/keys/id_ed25519.pub">id_ed25519.pub</a></p>
+</div>
+<p>
+  <a id="copyleft" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">
+    copyleft (c) 2024-2026 Suleyman Farajli
+  </a>
+</p>
+</body>
+</html>

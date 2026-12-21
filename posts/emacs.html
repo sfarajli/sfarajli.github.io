@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+	<meta name="viewport" content="width=1024">
+	<link rel='stylesheet' type='text/css' href="/style.css">
+	<link rel="icon" type="image/x-icon" href="/favicon.ico">
+	<title>Emacs</title>
+</head>
+<body>
+<div id="header">
+	<table id="bar">
+	<tr>
+		<td id='header-name'>Suleyman Farajli</td>
+		<td id='quote'></td>
+	</tr>
+	</table>
+	<script>
+		const quotes = [{text:"Uncensored",action:"#"}, {text:"Oh mamma mia!",action:"#"}, {text:"Memento Mori!",action:"https://en.wikipedia.org/wiki/Memento_mori"}, {text:"Oh là là!",action:"#"}, {text:"C'est légal parce que je le veux",action:"#"}, {text:"Spirito Sanoooooooo!",action:"#"}];
+		const pick = quotes[Math.floor(Math.random() * quotes.length)];
+		const link = document.createElement("a");
+		link.textContent = pick.text;
+		link.href = pick.action;
+		document.getElementById("quote").appendChild(link);
+	</script>
+
+	<hr class="separator">
+
+<div class="menu">
+	<a class="menu_item" href="/home/index.html">Home/</a>
+	<a class="menu_item" href="/posts/index.html">Posts/</a>
+	<a class="menu_item" href="/archive/index.html">Archive/</a>
+	<a class="menu_item" href="/keys/index.html">Keys/</a>
+	<a class="menu_item right_menu_item" href="https://git.farajli.net">Git</a>
+</div>
+</div>
+<div class="text">
+<p>Jeez, I never really understood how anyone uses Emacs.</p>
+<p>It takes years just to launch it, and honestly that’s the best thing about Emacs: it's trying to protect you from the monstrosity you’re about to witness.</p>
+<p>To start...</p>
+<p>It hijacks all the useful modifier keys, so your entire environment turns into Emacs because there are no keybinds left for the actual window manager.</p>
+<p>The keybinds are insane. Like bro, how the fuck do you press Meta-x which is a pretty common Emacs command yet it’s borderline impossible to hit comfortably. Even when you remap Caps to Ctrl, you still end up having to press that motherfucking Ctrl key that’s a mile away from the home row, in places where you can’t remap it (like the GRUB menu).</p>
+<p>Yeah, I know you can "fix" it by using these things called "Emacs distributions" (excuse me, a distribution for a fucking text editor??) or whatever, but at that point it’s basically no different than some garbage like VSShit. Or you can remap everything manually until it’s not even Emacs anymore just a cheap Vi clone.</p>
+<p>You can use Emacs if:</p>
+<ol>
+<li><p>The only window open on your entire desktop is Emacs.</p>
+</li>
+<li><p>You don’t care about typing comfortably, and you’re ready to throw up frigging kuji-in signs on your keyboard.</p>
+</li>
+</ol>
+<p>Or you can just use Vi.</p>
+<p>...</p>
+<p>Org mode is kinda cool tho.</p>
+</div>
+<p>
+  <a id="copyleft" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">
+    copyleft (c) 2024-2026 Suleyman Farajli
+  </a>
+</p>
+</body>
+</html>

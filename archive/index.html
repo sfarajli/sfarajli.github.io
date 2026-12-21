@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+	<meta name="viewport" content="width=1024">
+	<link rel='stylesheet' type='text/css' href="/style.css">
+	<link rel="icon" type="image/x-icon" href="/favicon.ico">
+	<title>Archive</title>
+</head>
+<body>
+<div id="header">
+	<table id="bar">
+	<tr>
+		<td id='header-name'>Suleyman Farajli</td>
+		<td id='quote'></td>
+	</tr>
+	</table>
+	<script>
+		const quotes = [{text:"Uncensored",action:"#"}, {text:"Oh mamma mia!",action:"#"}, {text:"Memento Mori!",action:"https://en.wikipedia.org/wiki/Memento_mori"}, {text:"Oh là là!",action:"#"}, {text:"C'est légal parce que je le veux",action:"#"}, {text:"Spirito Sanoooooooo!",action:"#"}];
+		const pick = quotes[Math.floor(Math.random() * quotes.length)];
+		const link = document.createElement("a");
+		link.textContent = pick.text;
+		link.href = pick.action;
+		document.getElementById("quote").appendChild(link);
+	</script>
+
+	<hr class="separator">
+
+<div class="menu">
+	<a class="menu_item" href="/home/index.html">Home/</a>
+	<a class="menu_item" href="/posts/index.html">Posts/</a>
+	<a class="menu_item" href="/archive/index.html">Archive/</a>
+	<a class="menu_item" href="/keys/index.html">Keys/</a>
+	<a class="menu_item right_menu_item" href="https://git.farajli.net">Git</a>
+</div>
+</div>
+<div class="text">
+<p>This archive includes both my own projects and third-party software that I use.</p>
+<h2>My Projects</h2>
+<h3>SLCF</h3>
+<p>Suleyman's Linux Configuration Files.</p>
+<ul>
+<li>Source: <a href="https://git.farajli.net/slcf">git.farajli.net/slcf</a></li>
+<li>Download: <a href="/archive/slcf-0.3.tar.gz">slcf-0.3.tar.gz</a></li>
+</ul>
+<h3>DWM</h3>
+<p>My build of Dynamic Window Manager.</p>
+<ul>
+<li>Source: <a href="https://git.farajli.net/dwm">git.farajli.net/dwm</a></li>
+<li>Download: <a href="/archive/dwm_farajli-6.5.4.tar.gz">dwm_farajli-6.5.4.tar.gz</a></li>
+</ul>
+<h3>ST</h3>
+<p>My build of Simple Terminal.</p>
+<ul>
+<li>Source: <a href="https://git.farajli.net/st">git.farajli.net/st</a></li>
+<li>Download: <a href="/archive/st_farajli-0.9.2.1.tar.gz">st_farajli-0.9.2.1.tar.gz</a></li>
+</ul>
+<h3>DMenu</h3>
+<p>My build of Dynamic Menu.</p>
+<ul>
+<li>Source: <a href="https://git.farajli.net/dmenu">git.farajli.net/dmenu</a></li>
+<li>Download: <a href="/archive/dmenu_farajli-5.3.0.tar.gz">dmenu_farajli-5.3.0.tar.gz</a></li>
+</ul>
+<h3>SLStatus</h3>
+<p>My build of SLStatus.</p>
+<ul>
+<li>Source: <a href="https://git.farajli.net/slstatus">git.farajli.net/slstatus</a></li>
+<li>Download: <a href="/archive/slstatus_farajli-1.0.1.tar.gz">slstatus_farajli-1.0.1.tar.gz</a></li>
+</ul>
+<h3>Slock</h3>
+<p>My build of Slock.</p>
+<ul>
+<li>Download: <a href="/archive/slock_farajli-1.6.0.tar.gz">slock_farajli-1.6.0.tar.gz</a></li>
+</ul>
+<h2>Third-Party Software</h2>
+<h3>Liberation Mono</h3>
+<p>The font I use in my desktop environment.</p>
+<ul>
+<li>Homepage: <a href="https://www.dafont.com/liberation-mono.font">dafont.com/liberation-mono.font</a></li>
+<li>Mirror: <a href="/archive/LiberationMono.tar.gz">LiberationMono.tar.gz</a></li>
+</ul>
+</div>
+<p>
+  <a id="copyleft" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">
+    copyleft (c) 2024-2026 Suleyman Farajli
+  </a>
+</p>
+</body>
+</html>

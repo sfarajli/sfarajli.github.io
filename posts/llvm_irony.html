@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+	<meta name="viewport" content="width=1024">
+	<link rel='stylesheet' type='text/css' href="/style.css">
+	<link rel="icon" type="image/x-icon" href="/favicon.ico">
+	<title>LLVM irony</title>
+</head>
+<body>
+<div id="header">
+	<table id="bar">
+	<tr>
+		<td id='header-name'>Suleyman Farajli</td>
+		<td id='quote'></td>
+	</tr>
+	</table>
+	<script>
+		const quotes = [{text:"Uncensored",action:"#"}, {text:"Oh mamma mia!",action:"#"}, {text:"Memento Mori!",action:"https://en.wikipedia.org/wiki/Memento_mori"}, {text:"Oh là là!",action:"#"}, {text:"C'est légal parce que je le veux",action:"#"}, {text:"Spirito Sanoooooooo!",action:"#"}];
+		const pick = quotes[Math.floor(Math.random() * quotes.length)];
+		const link = document.createElement("a");
+		link.textContent = pick.text;
+		link.href = pick.action;
+		document.getElementById("quote").appendChild(link);
+	</script>
+
+	<hr class="separator">
+
+<div class="menu">
+	<a class="menu_item" href="/home/index.html">Home/</a>
+	<a class="menu_item" href="/posts/index.html">Posts/</a>
+	<a class="menu_item" href="/archive/index.html">Archive/</a>
+	<a class="menu_item" href="/keys/index.html">Keys/</a>
+	<a class="menu_item right_menu_item" href="https://git.farajli.net">Git</a>
+</div>
+</div>
+<div class="text">
+<p>I'd probably also add: <code>easy to build/deploy</code> here.</p>
+<blockquote><p>The world needs better compiler tools, tools which are built as libraries. This
+design point allows reuse of the tools in new and novel ways. However, building
+the tools as libraries isn't enough: they must have clean APIs, be as
+decoupled from each other as possible, and be easy to modify/extend.  This
+requires clean layering, decent design, and avoiding tying the libraries to a
+specific use.  Oh yeah, did I mention that we want the resultant libraries to
+be as fast as possible? :)</p>
+</blockquote>
+<blockquote><ul>
+<li>Chris Lattner (2007). Source: <a href="https://zivgitlab.uni-muenster.de/HPC2SE-Project/pacxx-llvm/-/blob/d519de082766bb71e13f6a516b305ff841c6b48c/docs/HistoricalNotes/2007-OriginalClangReadme.txt">Original Clang README</a></li>
+</ul>
+</blockquote>
+<p>But the irony, though, lol...</p>
+</div>
+<p>
+  <a id="copyleft" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">
+    copyleft (c) 2024-2026 Suleyman Farajli
+  </a>
+</p>
+</body>
+</html>

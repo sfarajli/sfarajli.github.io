@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+	<meta name="viewport" content="width=1024">
+	<link rel='stylesheet' type='text/css' href="/style.css">
+	<link rel="icon" type="image/x-icon" href="/favicon.ico">
+	<title>About site generators.</title>
+</head>
+<body>
+<div id="header">
+	<table id="bar">
+	<tr>
+		<td id='header-name'>Suleyman Farajli</td>
+		<td id='quote'></td>
+	</tr>
+	</table>
+	<script>
+		const quotes = [{text:"Uncensored",action:"#"}, {text:"Oh mamma mia!",action:"#"}, {text:"Memento Mori!",action:"https://en.wikipedia.org/wiki/Memento_mori"}, {text:"Oh là là!",action:"#"}, {text:"C'est légal parce que je le veux",action:"#"}, {text:"Spirito Sanoooooooo!",action:"#"}];
+		const pick = quotes[Math.floor(Math.random() * quotes.length)];
+		const link = document.createElement("a");
+		link.textContent = pick.text;
+		link.href = pick.action;
+		document.getElementById("quote").appendChild(link);
+	</script>
+
+	<hr class="separator">
+
+<div class="menu">
+	<a class="menu_item" href="/home/index.html">Home/</a>
+	<a class="menu_item" href="/posts/index.html">Posts/</a>
+	<a class="menu_item" href="/archive/index.html">Archive/</a>
+	<a class="menu_item" href="/keys/index.html">Keys/</a>
+	<a class="menu_item right_menu_item" href="https://git.farajli.net">Git</a>
+</div>
+</div>
+<div class="text">
+<p>Hugo is a static website generator. If you were to look at the source code of this very website,
+you would see that its layout is also very similar to Hugo, yet it doesn't use it.</p>
+<p>Hugo (and probably other site generators as well) is a little too complex for simple site generation.
+You see, site generators like Hugo are designed to work on different websites, use complex directory layouts,
+and are bundled with all these fancy features that you probably don't even need.
+Of course, That's not a big problem, but I personally find it a little overkill, not elegant, and even ugly.</p>
+<p>Not using Hugo means you would have to write your own site generator from scratch,
+because writing plain HTML isn't really an option. Doing that isn't hard, and it has the added benefit of
+being built into the repository itself along with all the content, making it way more flexible than Hugo,
+and also dependent on less external software.</p>
+<p>Using Hugo is fine, but I would rather use simple shell or Python scripts with
+a basic Markdown compiler like <a href="https://github.com/Gottox/smu">smu</a>.</p>
+</div>
+<p>
+  <a id="copyleft" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">
+    copyleft (c) 2024-2026 Suleyman Farajli
+  </a>
+</p>
+</body>
+</html>

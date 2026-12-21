@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+	<meta name="viewport" content="width=1024">
+	<link rel='stylesheet' type='text/css' href="/style.css">
+	<link rel="icon" type="image/x-icon" href="/favicon.ico">
+	<title>New website.</title>
+</head>
+<body>
+<div id="header">
+	<table id="bar">
+	<tr>
+		<td id='header-name'>Suleyman Farajli</td>
+		<td id='quote'></td>
+	</tr>
+	</table>
+	<script>
+		const quotes = [{text:"Uncensored",action:"#"}, {text:"Oh mamma mia!",action:"#"}, {text:"Memento Mori!",action:"https://en.wikipedia.org/wiki/Memento_mori"}, {text:"Oh là là!",action:"#"}, {text:"C'est légal parce que je le veux",action:"#"}, {text:"Spirito Sanoooooooo!",action:"#"}];
+		const pick = quotes[Math.floor(Math.random() * quotes.length)];
+		const link = document.createElement("a");
+		link.textContent = pick.text;
+		link.href = pick.action;
+		document.getElementById("quote").appendChild(link);
+	</script>
+
+	<hr class="separator">
+
+<div class="menu">
+	<a class="menu_item" href="/home/index.html">Home/</a>
+	<a class="menu_item" href="/posts/index.html">Posts/</a>
+	<a class="menu_item" href="/archive/index.html">Archive/</a>
+	<a class="menu_item" href="/keys/index.html">Keys/</a>
+	<a class="menu_item right_menu_item" href="https://git.farajli.net">Git</a>
+</div>
+</div>
+<div class="text">
+<h3>I have a website!</h3>
+<p>As of June 13th 2024, the best website on the internet has officially been created.</p>
+<p>This site is not made by using one of those fancy and bloated site generators
+or any garbage like that, it was created, quite surprisingly, by writing HTML and
+CSS, as it is supposed to be, though it is a little inefficient, error-prone
+and a pain writing HTML and adding boilerplate code to each file,
+thus it's quite probable that I shall write a small program to do that automatically
+for me in the future, but that program won't be the same as bloated site generators,
+in fact, it'd basically be the same as manual way of writing HTML.
+Here are some of the advantages of my website compared to a lot of contemporary ones.</p>
+<ul>
+<li>Doesn't fill your entire ram.</li>
+<li>Doesn't have ads, tracker or unnecessary JavaScript.</li>
+<li>Loads <strong>Fast</strong>!</li>
+</ul>
+<p>As of now, there isn't that much of content here, but I will probably add a lot more.</p>
+</div>
+<p>
+  <a id="copyleft" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">
+    copyleft (c) 2024-2026 Suleyman Farajli
+  </a>
+</p>
+</body>
+</html>

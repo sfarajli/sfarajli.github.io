@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+	<meta name="viewport" content="width=1024">
+	<link rel='stylesheet' type='text/css' href="/style.css">
+	<link rel="icon" type="image/x-icon" href="/favicon.ico">
+	<title>POSIX and GNU Makefiles</title>
+</head>
+<body>
+<div id="header">
+	<table id="bar">
+	<tr>
+		<td id='header-name'>Suleyman Farajli</td>
+		<td id='quote'></td>
+	</tr>
+	</table>
+	<script>
+		const quotes = [{text:"Uncensored",action:"#"}, {text:"Oh mamma mia!",action:"#"}, {text:"Memento Mori!",action:"https://en.wikipedia.org/wiki/Memento_mori"}, {text:"Oh là là!",action:"#"}, {text:"C'est légal parce que je le veux",action:"#"}, {text:"Spirito Sanoooooooo!",action:"#"}];
+		const pick = quotes[Math.floor(Math.random() * quotes.length)];
+		const link = document.createElement("a");
+		link.textContent = pick.text;
+		link.href = pick.action;
+		document.getElementById("quote").appendChild(link);
+	</script>
+
+	<hr class="separator">
+
+<div class="menu">
+	<a class="menu_item" href="/home/index.html">Home/</a>
+	<a class="menu_item" href="/posts/index.html">Posts/</a>
+	<a class="menu_item" href="/archive/index.html">Archive/</a>
+	<a class="menu_item" href="/keys/index.html">Keys/</a>
+	<a class="menu_item right_menu_item" href="https://git.farajli.net">Git</a>
+</div>
+</div>
+<div class="text">
+<p>One of the most confusing things about C/C++ projects is that there is no single “default” build system. This is not the case for many other programming languages (Python: pip, Rust: cargo, Lua: luarocks, etc.). While this is true for C++, it’s actually not the case for C. C does have a build system, and even an environment, and that environment is UNIX. On UNIX, the default build system is, of course, make(1).</p>
+<p>Make is a UNIX utility and it is standardized by POSIX, but programmers often treat GNU make (gmake) as if it’s the standard. They use GNU-specific options even when it isn’t necessary, and assume that’s how make “should” work. Almost everyone does this: most popular YouTube tutorials teach GNU make, and even in very professional projects programmers use gmake even when POSIX make would have been perfectly fine. GNU make is the “default” on GNU/Linux systems, but it is not the standard, so if you want your build system to be portable you should stick to POSIX make. POSIX make is much simpler, every make implementation can run it, and it does not add another build dependency to your projects because every UNIX system should have it installed.</p>
+<p>GNU make becomes a problem on non-GNU systems, and it can also make it harder for package maintainers to determine the correct build dependency. If you must use GNU make (because it has more features), don’t name your file <code>Makefile</code> name it <code>GNUmakefile</code> instead. Also keep in mind that by using gmake you are adding another build dependency. GNU make will automatically read GNUmakefile as well as a normal Makefile, and the name makes it clearer what you’re actually using.</p>
+<p>If you decide to use POSIX make, put <code>.POSIX:</code> at the beginning of your Makefile. If you’re using a BSD implementation it’s generally obvious, since BSD make isn’t commonly used outside of BSD-centric projects, but it’s still better to include a short comment specifying the expected implementation.</p>
+<p>You can use <a href="https://github.com/rmyorston/pdpmake">pdpmake</a> to check whether your Makefile uses any non-standard extensions.</p>
+</div>
+<p>
+  <a id="copyleft" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">
+    copyleft (c) 2024-2026 Suleyman Farajli
+  </a>
+</p>
+</body>
+</html>

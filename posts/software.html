@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+	<meta name="viewport" content="width=1024">
+	<link rel='stylesheet' type='text/css' href="/style.css">
+	<link rel="icon" type="image/x-icon" href="/favicon.ico">
+	<title>Software I use.</title>
+</head>
+<body>
+<div id="header">
+	<table id="bar">
+	<tr>
+		<td id='header-name'>Suleyman Farajli</td>
+		<td id='quote'></td>
+	</tr>
+	</table>
+	<script>
+		const quotes = [{text:"Uncensored",action:"#"}, {text:"Oh mamma mia!",action:"#"}, {text:"Memento Mori!",action:"https://en.wikipedia.org/wiki/Memento_mori"}, {text:"Oh là là!",action:"#"}, {text:"C'est légal parce que je le veux",action:"#"}, {text:"Spirito Sanoooooooo!",action:"#"}];
+		const pick = quotes[Math.floor(Math.random() * quotes.length)];
+		const link = document.createElement("a");
+		link.textContent = pick.text;
+		link.href = pick.action;
+		document.getElementById("quote").appendChild(link);
+	</script>
+
+	<hr class="separator">
+
+<div class="menu">
+	<a class="menu_item" href="/home/index.html">Home/</a>
+	<a class="menu_item" href="/posts/index.html">Posts/</a>
+	<a class="menu_item" href="/archive/index.html">Archive/</a>
+	<a class="menu_item" href="/keys/index.html">Keys/</a>
+	<a class="menu_item right_menu_item" href="https://git.farajli.net">Git</a>
+</div>
+</div>
+<div class="text">
+<p>Here are some programs I happen to like. Like most people, I value performance and customizability, but I also care about correctness whether the code follows standards and UNIX conventions instead of ad-hoc solutions that focus too heavily on mainstream OSes (like GNU/Linux). I do this because I don’t want to become dependent on GNU/Linux, and I don’t really like the way GNU people write code and try to avoid gnu specific code as much as possible. </p>
+<p>You can get my configuration for most of these programs <a href="https://git.farajli.net/slcf.git">here</a>. </p>
+<h3>Operating systems</h3>
+<h4>Good </h4>
+<ul>
+<li><a href="https://archlinux.org">Arch Linux</a>: </li>
+<li><a href="https://gentoo.org">Gentoo</a>: Unique operating system with a proper wiki, see my <a href="../posts/gentoo.html">post</a> about it.</li>
+<li><a href="https://voidlinux.org">Void</a>: Great linux distros free from filthy systemd and glibc.</li>
+<li><a href="https://www.debian.org/">Debian</a>: Easy to install and use, the best distro for beginners.</li>
+<li><a href="https://www.freebsd.org/">FreeBSD</a>: Simple operating system with a clean and elegant codebase.</li>
+<li>[OpenBSD]</li>
+</ul>
+<h4>Bad</h4>
+<ul>
+<li>Fedora</li>
+<li><a href="https://ubuntu.com" class=orange_text>Ubuntu</a>: Debian done wrong with snaps.</li>
+<li><a href="https://manjaro.org" class=orange_text>Manjaro</a>: Same as ubuntu except even worse doesn't even work properly.</li>
+<li><span class=orange_text>MacOS</span>: BSD done wrong, with apple garbage.</li>
+<li><span class=orange_text>Windows</span>: Graphical trash.</li>
+</ul>
+<h3>Programming languages</h3>
+<h4>Good</h4>
+<ul>
+<li>C: Portable assembly, basically the default programming language for unix.</li>
+<li>Go: Modern version of C, very convenient and safe to write programs in.</li>
+<li>Posix Shell: Concise and convenient for scripts and small programs.</li>
+</ul>
+<h4>Mid</h4>
+<ul>
+<li>Rust</li>
+</ul>
+<h4>Bad</h4>
+<ul>
+<li>C++</li>
+</ul>
+<h3>Window managers</h3>
+<ul>
+<li><a href="https://dwm.suckless.org">DWM</a>: At first a little hard to configure but at the end totally worth it.</li>
+<li><a href="https://github.com/baskerville/bspwm">BSPWM</a>: Best static window manager, easy to configure with and an extraordinary tool called bspc.</li>
+</ul>
+<h3>Mid</h3>
+<ul>
+<li><a href="https://i3wm.org/">i3wm</a>: An average window manager, good for beginners.</li>
+</ul>
+<h3>Text editors</h3>
+<ul>
+<li>vim and <a href="https://neovim.io/">nvim</a>: Just way too convenient to be real.</li>
+</ul>
+<h4>Bad</h4>
+<h4>Terrible</h4>
+<ul>
+<li>Vs code</li>
+<li><span class=orange_text>JetBrains IDEs</span>: Bloated, heavy, overcomplicated and costs money(?).</li>
+</ul>
+<h3>Browser</h3>
+<p>None.</p>
+<ul>
+<li><a href="https://www.qutebrowser.org/">Qutebrowser</a>: Has vim-keybinds making it very convenient to use.</li>
+<li><a href="https://www.mozilla.org/en-GB/firefox/new/">Firefox</a>: Sometimes, you need a bloated browser to view bloated sites.</li>
+</ul>
+<h3>Terminal and terminal Utilities</h3>
+<ul>
+<li><a href="https://st.suckless.org/">st</a>: Terminal emulator though a little hard to configure.</li>
+<li><a href="https://alacritty.org/">alacritty</a>: Terminal emulator which works perfectly fine without any configuration.</li>
+<li><a href="https://cmus.github.io/">cmus</a>: Music player.</li>
+<li><a href="https://www.zsh.org/">zsh</a>: Interactive shell.</li>
+<li><a href="http://gondor.apana.org.au/~herbert/dash/">dash</a>: Shell script interpreter.</li>
+<li><a href="https://github.com/gokcehan/lf">lf</a>: File manager.</li>
+<li><a href="https://github.com/soimort/translate-shell">translate-shell</a>: Cli translator.</li>
+</ul>
+<h3>Xorg utilities</h3>
+<ul>
+<li><a href="https://tools.suckless.org/dmenu/">dmenu</a>: Interactive menu to select items.</li>
+<li><a href="https://tools.suckless.org/slstatus/">slstatus</a>: Status monitor.</li>
+<li><a href="https://mpv.io/">mpv</a>: Media player.</li>
+<li><a href="https://nsxiv.codeberg.page/">nsxiv</a>: Image viewer.</li>
+<li><a href="https://pwmt.org/projects/zathura/">zathura</a>: pdf viewer.</li>
+</ul>
+<h3>Other</h3>
+<ul>
+<li><a href="https://pandoc.org">pandoc</a>: Document converter.</li>
+<li><a href="https://git-scm.com/">git</a>: Version control system.</li>
+</ul>
+<h3>About hardware</h3>
+<p>I always try to avoid modern hardware 
+I don't really care about hardware because it is easily replacable and I am fine with whatever just works,
+as long as it not overpriced. If you use proper software any hardware should get the job done.</p>
+<p>I am not going to shill thinkpads like everyone else, though I think they are fine, to me only 2 things
+set apart thinkpads from all the other laptops, firstly, the fact that they are librebootable and, secondly,
+they are really cheap.</p>
+<h3>See also</h3>
+<ul>
+<li><a href="https://suckless.org/rocks/">Suckless Rocks page</a></li>
+<li><a href="https://harmful.cat-v.org/software/">Cat-v harmful stuff</a></li>
+<li><a href="https://lukesmith.xyz/programs/">Luke Smith's Post</a></li>
+</ul>
+</div>
+<p>
+  <a id="copyleft" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">
+    copyleft (c) 2024-2026 Suleyman Farajli
+  </a>
+</p>
+</body>
+</html>
